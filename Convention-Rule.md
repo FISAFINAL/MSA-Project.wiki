@@ -1,1 +1,2 @@
-Welcome to the MSA-Project wiki!
+# 🎈 전체 github Team Rule
+
